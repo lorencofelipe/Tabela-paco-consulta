@@ -1,0 +1,5 @@
+{
+  "name": "Analisador Nutricional TACO",
+  "description": "Uma aplicação web para consultar valores nutricionais de alimentos e analisar receitas com base na Tabela Brasileira de Composição de Alimentos (TACO), utilizando a API do Gemini.",
+  "requestFramePermissions": []
+}
